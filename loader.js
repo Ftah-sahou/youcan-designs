@@ -1,15 +1,7 @@
 
 (function () {
   var CLIENTS = {
-    "zahwastore.youcan.store": "hocine1",
-    "zaidishoop.youcan.store": "hocine2",
-    "kartistore.youcan.store": "hocine3",
-    "taghaossa.youcan.store": "hocine4",
-    "daaykalestore.youcan.store": "hocine4",
-    "nbeauty1.youcan.store": "hocine4",
-    "riadboutique.store": "hocine4",
-    "zerodix1.youcan.store": "hocine3",
-
+    
     // New client
     "youma54.youcan.store": "hocine4"
   };
