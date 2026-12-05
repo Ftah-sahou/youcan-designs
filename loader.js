@@ -44,14 +44,7 @@
 (function () {
   var CLIENTS = {
     // "example.com": "hocine1",
-    "zahwastore.youcan.store": "hocine1",
-    "zaidishoop.youcan.store": "hocine2",
-    "kartistore.youcan.store": "hocine3",
     "youma54.youcan.store": "hocine3",
-    "daaykalestore.youcan.store": "hocine4",
-    "nbeauty1.youcan.store": "hocine4", 
-    "riadboutique.store": "hocine4",
-    "zerodix1.youcan.store": "hocine3",
     
 
   };
