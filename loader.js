@@ -3,7 +3,7 @@
   var CLIENTS = {
     
     // New client
-    "youma54.youcan.store": "hocine3"
+    "youma54.youcan.store": "hocine1"
   };
 
   var host = (window.location.hostname || "").toLowerCase();
