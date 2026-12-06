@@ -1,7 +1,3 @@
-/* Central loader - youcan-designs
-   Zid client jdid: zid ster wahed f CLIENTS b domain dyal store -> design (hocine1..hocine4),
-   men be3d purge: https://purge.jsdelivr.net/gh/james1937castro-rgb/youcan-designs@main/loader.js */
-/* Anti-inspect: kay7bes right-click w ikhtisarat dyal inspect, w kaytle3 message b English ila tfteh DevTools. */
 (function () {
   var MSG = "<div style='font:20px sans-serif;text-align:center;padding:20vh 20px'>This page is not available.</div>";
   var blocked = false;
