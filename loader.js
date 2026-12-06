@@ -39,7 +39,6 @@
 })();
 (function () {
   var CLIENTS = {
-    // "example.com": "hocine1",
     "youma54.youcan.store": "hocine4",
 
     
@@ -48,7 +47,7 @@
   var host = (window.location.hostname || "").toLowerCase();
   var design = CLIENTS[host] || CLIENTS[host.replace(/^www\./, "")] || CLIENTS["www." + host];
   if (!design) return;
-  var base = "https://cdn.jsdelivr.net/gh/Ftah-sahou/youcan-designs@main/" + design + "/";
+  var base = "https://cdn.jsdelivr.net/gh/Ftah-sahou/youcan-designs@main/loader.js" + design + "/";
   var link = document.createElement("link");
   link.rel = "stylesheet";
   link.href = base + "style.css";
