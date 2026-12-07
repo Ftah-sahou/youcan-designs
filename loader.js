@@ -12,7 +12,7 @@
     "youma54.youcan.store": "hocine4"
 
     // Add other stores when needed:
-    // "https://youma54.youcan.store/": "hocine4",
+    // "youma54.youcan.store": "hocine4",
     // "example2.youcan.store": "hocine2",
     // "example3.youcan.store": "hocine3"
   };
