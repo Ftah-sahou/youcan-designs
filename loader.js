@@ -1,63 +1,29 @@
+
 (function () {
-  var MSG = "<div style='font:20px sans-serif;text-align:center;padding:20vh 20px'>This page is not available.</div>";
-  var blocked = false;
-  function block() {
-    if (blocked) return;
-    blocked = true;
-    try { document.body.innerHTML = MSG; } catch (e) {}
-  }
-  document.addEventListener("contextmenu", function (e) { e.preventDefault(); });
-  document.addEventListener("keydown", function (e) {
-    var k = (e.key || "").toUpperCase();
-    var ctrl = e.ctrlKey || e.metaKey;
-    if (
-      e.key === "F12" ||
-      (ctrl && e.shiftKey && ["I", "J", "C", "K"].indexOf(k) > -1) ||
-      (ctrl && k === "U") ||
-      (ctrl && k === "S") ||
-      (e.metaKey && e.altKey && ["I", "J", "C", "U"].indexOf(k) > -1)
-    ) {
-      e.preventDefault();
-      block();
-    }
-  });
-  /* DevTools detection ghi f PC: f hatif (touch) ma kaynach, bach ma tbanch risala ghalta l clients. */
-  var isTouch = ("ontouchstart" in window) || (window.matchMedia && window.matchMedia("(pointer: coarse)").matches);
-  if (!isTouch) {
-    var hits = 0;
-    setInterval(function () {
-      var threshold = 160;
-      var widthDiff = window.outerWidth - window.innerWidth;
-      var heightDiff = window.outerHeight - window.innerHeight;
-      if (widthDiff > threshold || heightDiff > threshold) { block(); return; }
-      var start = Date.now();
-      debugger;
-      if (Date.now() - start > 250) { hits++; if (hits >= 3) { block(); } }
-      else { hits = 0; }
-    }, 1000);
-  }
-})();
-(function () {
+  "use strict";
+
   var CLIENTS = {
-    "youma54.youcan.store": "hocine4",
-
-    
-
+    "youma54.youcan.store": "hocine4"
   };
-  var host = (window.location.hostname || "").toLowerCase();
-  var design = CLIENTS[host] || CLIENTS[host.replace(/^www\./, "")] || CLIENTS["www." + host];
+
+  var host = window.location.hostname.toLowerCase();
+  var design = CLIENTS[host];
+
   if (!design) return;
-  var base = "https://cdn.jsdelivr.net/gh/Ftah-sahou/youcan-designs@main/loader.js" + design + "/";
+
+  var base =
+    "https://cdn.jsdelivr.net/gh/Ftah-sahou/youcan-designs@main/" +
+    design + "/";
+
   var link = document.createElement("link");
   link.rel = "stylesheet";
   link.href = base + "style.css";
-  try { link.blocking = "render"; } catch (e) {}
-  var ctrl = document.getElementById("custom-colors-controller");
-  if (ctrl && ctrl.parentNode) { ctrl.parentNode.insertBefore(link, ctrl); }
-  else { (document.head || document.documentElement).appendChild(link); }
-  window.__hocineOk = design;
+  document.head.appendChild(link);
+
   var script = document.createElement("script");
   script.src = base + "script.js";
   script.async = true;
-  (document.head || document.documentElement).appendChild(script);
+  document.head.appendChild(script);
+
+  window.__hocineOk = design;
 })();
